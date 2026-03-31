@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-discovery-compatibility-auditor"
+version = "0.1.0"
+description = "Small local CLI auditor for repo-scoped skill, command, and AGENTS discovery compatibility."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+skill-discovery-compatibility-auditor = "skill_discovery_compatibility_auditor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
